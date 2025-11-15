@@ -1,0 +1,74 @@
+/*
+ * 1. 폰트 파일 정의 (폰트 파일(.woff, .woff2 등)을 플러그인 폴더의 /fonts/에 업로드했다고 가정)
+ */
+
+/* 한국어 폰트 정의 */
+@font-face {
+    font-family: 'KoreanCustomFont';
+    src: url('fonts/korean-font.woff2') format('woff2'); 
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* 태국어 폰트 정의 */
+@font-face {
+    font-family: 'ThaiCustomFont';
+    src: url('fonts/thai-font.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* 캄보디아어 폰트 정의 */
+@font-face {
+    font-family: 'CambodianCustomFont';
+    src: url('fonts/cambodian-font.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/*
+ * 2. 언어별 폰트 적용 (body 클래스를 이용)
+ */
+
+/* 한국어 페이지일 때: <body>.lang-ko */
+body.lang-ko {
+    /* 전체 페이지의 기본 폰트를 지정 */
+    font-family: 'KoreanCustomFont', '맑은 고딕', sans-serif !important;
+}
+
+/* 태국어 페이지일 때: <body>.lang-th */
+body.lang-th {
+    /* 전체 페이지의 기본 폰트를 지정 */
+    font-family: 'ThaiCustomFont', sans-serif !important;
+}
+
+/* 캄보디아어 페이지일 때: <body>.lang-km */
+body.lang-km {
+    /* 전체 페이지의 기본 폰트를 지정 */
+    font-family: 'CambodianCustomFont', 'Khmer OS', 'Khmer OS System', sans-serif !important;
+}
+
+/* ---------------------------------------------------- */
+/* Elementor 언어 전환 위젯 기본 스타일 */
+.custom-language-switcher-wrapper {
+    padding: 10px 0;
+}
+.lang-switch-link {
+    padding: 5px 10px;
+    text-decoration: none;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: all 0.3s;
+    display: inline-block;
+}
+.lang-switch-link.active {
+    background-color: #0073aa;
+    color: #fff;
+    border-color: #0073aa;
+    font-weight: bold;
+}
+.separator {
+    margin: 0 5px;
+    color: #666;
+}
